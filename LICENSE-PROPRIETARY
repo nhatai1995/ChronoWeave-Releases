@@ -1,0 +1,11 @@
+ChronoWeave Pro & Team — Commercial License Notice
+
+Copyright (c) 2026 ChronoWeave. All rights reserved.
+
+This repository contains proprietary commercial modules (Shared Causal Capsules
+`.cwc` signing, Pre-Execution Policy Guard, Tamper-Evident Audit Trail, and
+Offline Ed25519 Licensing) built atop the MIT-licensed `cw-core` library from
+ChronoWeave (https://github.com/nhatai1995/ChronoWeave).
+
+Unauthorized copying, redistribution, or commercial use without a valid
+ChronoWeave Pro or Team license is prohibited.
